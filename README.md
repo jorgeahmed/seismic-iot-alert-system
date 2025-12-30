@@ -5,6 +5,7 @@
 ![IoT](https://img.shields.io/badge/Hardware-IoT_Sensors-black?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 ![Code Style](https://img.shields.io/badge/Code%20Style-Black-000000?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Case_Study-blue?style=for-the-badge)
 
 ## 📌 Business Case
 **SeismicAI** provides real-time earthquake early warning solutions. This project represents the core logic used to integrate **hardware sensors** with **cloud-based predictive analytics**, a system deployed for clients like **BBVA**.
